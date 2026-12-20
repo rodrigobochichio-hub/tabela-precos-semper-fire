@@ -217,6 +217,46 @@ body {
   color: var(--accent);
 }
 
+/* Faixa de vigência (mês da tabela + data da atualização) */
+.vigencia {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  background: var(--accent);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-md);
+}
+.vigencia-titulo,
+.vigencia-data {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 16px 24px;
+}
+.vigencia-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+}
+.vigencia-mes {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -.02em;
+  line-height: 1.15;
+  color: white;
+}
+.vigencia-data { background: #f2c14e; }
+.vigencia-data .vigencia-label { color: var(--ink); }
+.vigencia-dia {
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
 /* Busca */
 .search-wrap {
   position: relative;
@@ -544,6 +584,10 @@ body {
   .brand-sub { font-size: 10px; }
   .header-meta { gap: 12px; }
   .meta-item { display: none; }   /* esconde nos pequenos */
+  .vigencia-titulo, .vigencia-data { padding: 12px 14px; }
+  .vigencia-label { font-size: 12px; }
+  .vigencia-mes { font-size: 20px; }
+  .vigencia-dia { font-size: 18px; }
   .filters { gap: 12px; padding: 12px; }
   .filter-group { min-width: 100%; }
   .grid { grid-template-columns: 1fr; gap: 10px; }
