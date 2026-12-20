@@ -1,6 +1,6 @@
 {
- "atualizado_em": "03/11/2026",
- "periodo": "Novembro/2026",
+ "atualizado_em": "20/12/2026",
+ "periodo": "Janeiro/2027",
  "total": 448,
  "produtos": [
   {
@@ -18,8 +18,8 @@
    "forn": "CBC",
    "marca": "CBC",
    "cat": "Armas",
-   "pcc": 13891,
-   "psc": 12224
+   "pcc": 13145,
+   "psc": 11567
   },
   {
    "cod": "10028480",
@@ -522,8 +522,8 @@
    "forn": "CBC",
    "marca": "CBC",
    "cat": "Armas",
-   "pcc": 11782,
-   "psc": 10368
+   "pcc": 9874,
+   "psc": 8689
   },
   {
    "cod": "79000261",
@@ -531,8 +531,8 @@
    "forn": "CBC",
    "marca": "CBC",
    "cat": "Armas",
-   "pcc": 15396,
-   "psc": 13548
+   "pcc": 14663,
+   "psc": 12903
   },
   {
    "cod": "79000266",
@@ -540,8 +540,8 @@
    "forn": "CBC",
    "marca": "CBC",
    "cat": "Armas",
-   "pcc": 37392,
-   "psc": 32904
+   "pcc": 35611,
+   "psc": 31337
   },
   {
    "cod": "79000265",
@@ -549,8 +549,8 @@
    "forn": "CBC",
    "marca": "CBC",
    "cat": "Armas",
-   "pcc": 37392,
-   "psc": 32904
+   "pcc": 35611,
+   "psc": 31337
   },
   {
    "cod": "10034531",
@@ -783,8 +783,8 @@
    "forn": "CBC",
    "marca": "CBC",
    "cat": "Armas",
-   "pcc": 19209,
-   "psc": 16903
+   "pcc": 18295,
+   "psc": 16099
   },
   {
    "cod": "79000268",
@@ -792,8 +792,8 @@
    "forn": "CBC",
    "marca": "CBC",
    "cat": "Armas",
-   "pcc": 27946,
-   "psc": 24592
+   "pcc": 26616,
+   "psc": 23422
   },
   {
    "cod": "10026736",
@@ -2034,8 +2034,8 @@
    "forn": "CBC",
    "marca": "CBC",
    "cat": "Munição",
-   "pcc": 224,
-   "psc": 197
+   "pcc": 1051,
+   "psc": 924
   },
   {
    "cod": "10000861",
@@ -2052,8 +2052,8 @@
    "forn": "CBC",
    "marca": "CBC",
    "cat": "Munição",
-   "pcc": 155,
-   "psc": 136
+   "pcc": 145,
+   "psc": 127
   },
   {
    "cod": "10026605",
@@ -2466,8 +2466,8 @@
    "forn": "PAVEI",
    "marca": "BRESCIA",
    "cat": "Armas",
-   "pcc": 8813,
-   "psc": 7755
+   "pcc": 9694,
+   "psc": 8530
   },
   {
    "cod": "BRE00001",
@@ -2511,8 +2511,8 @@
    "forn": "PAVEI",
    "marca": "BROWNING",
    "cat": "Armas",
-   "pcc": 10876,
-   "psc": 9570
+   "pcc": 11964,
+   "psc": 10528
   },
   {
    "cod": "BRO00032",
@@ -2520,8 +2520,8 @@
    "forn": "PAVEI",
    "marca": "BROWNING",
    "cat": "Armas",
-   "pcc": 12640,
-   "psc": 11123
+   "pcc": 13904,
+   "psc": 12235
   },
   {
    "cod": "BRO00035",
@@ -2529,8 +2529,8 @@
    "forn": "PAVEI",
    "marca": "BROWNING",
    "cat": "Armas",
-   "pcc": 11758,
-   "psc": 10347
+   "pcc": 12934,
+   "psc": 11381
   },
   {
    "cod": "BRO00003",
@@ -2538,8 +2538,8 @@
    "forn": "PAVEI",
    "marca": "BROWNING",
    "cat": "Armas",
-   "pcc": 13297,
-   "psc": 11701
+   "pcc": 14626,
+   "psc": 12870
   },
   {
    "cod": "BRO00005",
@@ -2547,8 +2547,8 @@
    "forn": "PAVEI",
    "marca": "BROWNING",
    "cat": "Armas",
-   "pcc": 12956,
-   "psc": 11401
+   "pcc": 14251,
+   "psc": 12540
   },
   {
    "cod": "KIT00009",
@@ -2556,8 +2556,8 @@
    "forn": "PAVEI",
    "marca": "BROWNING",
    "cat": "Armas",
-   "pcc": 14551,
-   "psc": 12804
+   "pcc": 16006,
+   "psc": 14085
   },
   {
    "cod": "KIT00010",
@@ -2574,8 +2574,8 @@
    "forn": "PAVEI",
    "marca": "BROWNING",
    "cat": "Carregadores",
-   "pcc": 1212,
-   "psc": 1066
+   "pcc": 1334,
+   "psc": 1173
   },
   {
    "cod": "BRO00099",
@@ -2583,8 +2583,8 @@
    "forn": "PAVEI",
    "marca": "BROWNING",
    "cat": "Carregadores",
-   "pcc": 873,
-   "psc": 768
+   "pcc": 959,
+   "psc": 843
   },
   {
    "cod": "BRO00071",
@@ -2592,8 +2592,8 @@
    "forn": "PAVEI",
    "marca": "BROWNING",
    "cat": "Carregadores",
-   "pcc": 909,
-   "psc": 799
+   "pcc": 1001,
+   "psc": 880
   },
   {
    "cod": "BRO00101",
@@ -2601,8 +2601,8 @@
    "forn": "PAVEI",
    "marca": "BROWNING",
    "cat": "Carregadores",
-   "pcc": 1362,
-   "psc": 1198
+   "pcc": 1499,
+   "psc": 1319
   },
   {
    "cod": "BRO00025",
@@ -2610,8 +2610,8 @@
    "forn": "PAVEI",
    "marca": "BROWNING",
    "cat": "Carregadores",
-   "pcc": 1139,
-   "psc": 1002
+   "pcc": 995,
+   "psc": 875
   },
   {
    "cod": "KIT00015",
@@ -2664,8 +2664,8 @@
    "forn": "PAVEI",
    "marca": "HATSAN",
    "cat": "Armas",
-   "pcc": 5162,
-   "psc": 4542
+   "pcc": 6319,
+   "psc": 5560
   },
   {
    "cod": "KIT00020",
@@ -2673,8 +2673,8 @@
    "forn": "PAVEI",
    "marca": "HATSAN",
    "cat": "Armas",
-   "pcc": 6184,
-   "psc": 5441
+   "pcc": 6907,
+   "psc": 6078
   },
   {
    "cod": "KIT00023",
@@ -2871,8 +2871,8 @@
    "forn": "PAVEI",
    "marca": "TAURUS",
    "cat": "Armas",
-   "pcc": 37942,
-   "psc": 33388
+   "pcc": 36541,
+   "psc": 32156
   },
   {
    "cod": "TAU00169",
@@ -2934,8 +2934,8 @@
    "forn": "PAVEI",
    "marca": "TAURUS",
    "cat": "Armas",
-   "pcc": 6500,
-   "psc": 5720
+   "pcc": 6721,
+   "psc": 5914
   },
   {
    "cod": "TAU00227",
@@ -2970,8 +2970,8 @@
    "forn": "PAVEI",
    "marca": "TAURUS",
    "cat": "Armas",
-   "pcc": 6978,
-   "psc": 6140
+   "pcc": 7262,
+   "psc": 6390
   },
   {
    "cod": "TAU00200",
@@ -2997,8 +2997,8 @@
    "forn": "PAVEI",
    "marca": "TAURUS",
    "cat": "Armas",
-   "pcc": 9368,
-   "psc": 8243
+   "pcc": 8125,
+   "psc": 7150
   },
   {
    "cod": "TAU00228",
@@ -3006,8 +3006,8 @@
    "forn": "PAVEI",
    "marca": "TAURUS",
    "cat": "Armas",
-   "pcc": 9093,
-   "psc": 8001
+   "pcc": 8758,
+   "psc": 7707
   },
   {
    "cod": "PROMO",
@@ -3015,8 +3015,8 @@
    "forn": "PAVEI",
    "marca": "TAURUS",
    "cat": "Armas",
-   "pcc": 7963,
-   "psc": 7007,
+   "pcc": 6883,
+   "psc": 6057,
    "promo": true
   },
   {
@@ -3088,8 +3088,8 @@
    "forn": "PAVEI",
    "marca": "TAURUS",
    "cat": "Armas",
-   "pcc": 10273,
-   "psc": 9040
+   "pcc": 10134,
+   "psc": 8917
   },
   {
    "cod": "TAU00077",
@@ -3269,8 +3269,8 @@
    "forn": "PAVEI",
    "marca": "TAURUS",
    "cat": "Armas",
-   "pcc": 11551,
-   "psc": 10164
+   "pcc": 11124,
+   "psc": 9789
   },
   {
    "cod": "TAU00031",
@@ -3278,8 +3278,8 @@
    "forn": "PAVEI",
    "marca": "TAURUS",
    "cat": "Armas",
-   "pcc": 11123,
-   "psc": 9788
+   "pcc": 10713,
+   "psc": 9427
   },
   {
    "cod": "TAU00014",
@@ -3404,8 +3404,8 @@
    "forn": "PAVEI",
    "marca": "TAURUS",
    "cat": "Armas",
-   "pcc": 10742,
-   "psc": 9452
+   "pcc": 10135,
+   "psc": 8918
   },
   {
    "cod": "TAU00105",
@@ -3557,8 +3557,8 @@
    "forn": "PAVEI",
    "marca": "TAURUS",
    "cat": "Armas",
-   "pcc": 9015,
-   "psc": 7933
+   "pcc": 8683,
+   "psc": 7641
   },
   {
    "cod": "TAU00018",
@@ -3818,8 +3818,8 @@
    "forn": "PAVEI",
    "marca": "TAURUS",
    "cat": "Carregadores",
-   "pcc": 11370,
-   "psc": 10005
+   "pcc": 10951,
+   "psc": 9636
   },
   {
    "cod": "GLO00006",
